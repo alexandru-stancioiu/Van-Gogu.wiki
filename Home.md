@@ -10,9 +10,10 @@ Impartire task-uri echipa:
 
     1. Implementare Julia
     2. Implementare Mandelbrot
-    3. SDD
-    4. Makefile + testare
-    5. Code review
+    3. Paralelizare
+    4. SDD
+    5. Makefile + testare
+    6. Code review
 
 Prezentare generala a proiectului:
 Ne propunem sa generam imagini in tonuri de gri folosind geometrie fractalica (mai exact multimi Julia si Mandelbrot) pe baza unor fisiere de intrare. Aceastea definesc tipul de multime care va fi generata, subspatiul din planul complex pentru care se realizeaza calculul, un numar real care defineste rezolutia in subspatul ales, cat si numarul de iteratii. In cazul multimii Julia, se foloseste si un parametru complex al functiei de generare.
