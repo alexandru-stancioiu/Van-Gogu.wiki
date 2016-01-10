@@ -22,14 +22,14 @@ Link cerinta: http://elf.cs.pub.ro/mps/wiki/proiect/proiect-2
 
 Rolurile membrilor echipei:
 
-Stancioiu Alexandru - dezvoltator - generare folosind Julia
+Stancioiu Alexandru - dezvoltator (generare folosind Julia)
 
 Zamfir Stefan Cosmin - technical writer/code review
 
 Laita Stefan Claudiu - tester/technical writer
 
-Florina Carciumaru - Paralelizare folosind MPI
+Florina Carciumaru - dezvoltator (Paralelizare folosind MPI)
 
-Andrei Macavei - generare folosind Mandelbrot
+Andrei Macavei - dezvoltator (generare folosind Mandelbrot)
 
 Link folder Google Drive: https://drive.google.com/drive/folders/0B3WLs1q3bG_AOHJqdUhIbUNHZ1k
